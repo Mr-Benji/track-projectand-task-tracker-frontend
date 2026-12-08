@@ -8,7 +8,7 @@ export function readError(error) {
         const text = typeof data === "string" ? data :data.error;
         return error.response.status + ": " + text;
     }
-    return "Cannot reach the server. is spring boot backend running?";
+    return "Cannot reach the server. Is spring Boot running?";
     
 }
 export default api;
