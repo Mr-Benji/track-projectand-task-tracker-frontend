@@ -7,16 +7,16 @@ function Layout() {
 
     return (
         <div>
-            <header className="bg-white boarder-b border-gray-200">
-                <div className="max-w-5x1 mx-auto px-6 py-4">
-                    <h1 className="text-xl font-bond">Track Project and Task Tracker</h1>
+            <header className="bg-white border-b border-gray-200">
+                <div className="max-w-5xl mx-auto px-6 py-4">
+                    <h1 className="text-xl font-bold">Track Project and Task Tracker</h1>
                     <nav className="flex flex-wrap gap-2 mt-3">
                         <NavLink to="/" end className={linkClass}>Home</NavLink>
                         <NavLink to ="/projects" className={linkClass}>Projects</NavLink>
                         <NavLink to ="/members" className={linkClass}>Members</NavLink>
                         <NavLink to ="/skills" className={linkClass}>Skills</NavLink>
                         <NavLink to ="/workstations" className={linkClass}>Workstations</NavLink>
-                        <NavLink to ="/tasks" className={linkClass}>Tasks</ NavLink>
+                        <NavLink to ="/tasks" className={linkClass}>Tasks</NavLink>
                     </nav>
                 </div>
             </header>
