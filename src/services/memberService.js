@@ -1,6 +1,6 @@
 import api from "../api/api";
-export const getAllMembers = () => api.get(`/members/${id}`);
-export const getMemberById = (id) => api.get("/members/save",data);
+export const getAllMembers = () => api.get("/members/all");
+export const getMemberById = (id) => api.get(`/members/${id}`);
 export const createMember = (data) => api.post("/members/save", data);
 export const updateMember = (id, data) => api.put(`/members/update/${id}`, data);
 export const deleteMember = (id) => api.delete(`/members/delete/${id}`);

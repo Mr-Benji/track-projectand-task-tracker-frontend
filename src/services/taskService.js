@@ -1,6 +1,6 @@
 import api from "../api/api";
 export const getAllTasks = () => api.get("/tasks/all");
-export const getTasksById = (id) => api.get(`/tasks/${id}`);
+export const getTaskById = (id) => api.get(`/tasks/${id}`);
 export const deleteTask = (id) => api.delete(`/tasks/delete/${id}`);
 
 export const createTask = (data) => api.post("/tasks/save", data);
